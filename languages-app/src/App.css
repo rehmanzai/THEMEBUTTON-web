@@ -1,0 +1,124 @@
+/* Page Styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* Container */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 50px;
+}
+
+/* Common Button Style */
+button {
+  width: 180px;
+  height: 60px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button {
+  background: linear-gradient(45deg, #94b9ed, #04f0c5);
+  background-size: 200%;
+  transition: transform 0.6s ease, background-position 0.6s ease, box-shadow 0.6s ease;
+
+   opacity: 0;
+  animation: slideDown 2.5s ease-out forwards;
+}
+
+.container button:nth-child(1) { animation-delay: 1.5s; }
+.container button:nth-child(2) { animation-delay: 1.7s; }
+.container button:nth-child(3) { animation-delay: 1.9s; }
+.container button:nth-child(4) { animation-delay: 2.1s; }
+.container button:nth-child(5) { animation-delay: 2.3s; }
+.container button:nth-child(6) { animation-delay: 2.5s; }
+
+.container button:nth-child(7) { animation-delay: 0s; }
+.container button:nth-child(8) { animation-delay: 0.2s; }
+.container button:nth-child(9) { animation-delay: 0.4s; }
+.container button:nth-child(10) { animation-delay: 0.6s; }
+.container button:nth-child(11) { animation-delay: 0.8s; }
+
+
+button:hover {
+  background-position: right;
+  transform: translateY(-12px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+/* Common Text Color */
+.light {
+  color: white;
+}
+
+/* Individual Colors */
+
+.red {
+  background-color: #f44336;
+}
+
+.pink {
+  background-color: #e91e63;
+  color: white;
+}
+
+.yellow {
+  background-color: #ffeb3b;
+  color: black;
+}
+
+.green {
+  background-color: #4caf50;
+}
+
+.blue {
+  background-color: #2196f3;
+}
+
+.purple {
+  background-color: #9c27b0;
+}
+
+.brown {
+  background-color: #52513d;
+  color: black;
+}
+
+.gray {
+  background-color: #757575;
+  color: white;
+}
+
+.orange {
+  background-color: #ff9800;
+}
+
+.moon {
+  background-color: #263238;
+}
+
+.brown {
+  background-color: #795548;
+}
+
+
+@keyframes slideDown {
+  from {
+    opacity: 0;                     /*opacity transparency ko control karti hai*/
+    transform: translateY(-120px);   /*Button apni original position se -120px upar move hua hua hoga  */
+  }
+     /*Phir animation start hogi: */
+  to {
+    opacity: 1;
+    transform: translateY(0);   /* Button neeche move hote hue apni original position par aa jayega */
+  }
+}
